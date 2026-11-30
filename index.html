@@ -4,363 +4,155 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Artem Polishchuk</title>
-  <meta name="description" content="Travel marketer in Berlin. I also build apps (SayLess, AlphaFlow, TVFlow, Playhouse Social Club) and make music as Shinju Beats and Cyber Forge.">
+  <meta name="description" content="Ukrainian in Berlin. Travel marketing by day, apps, beats and games nights the rest of the time.">
   <link rel="canonical" href="https://artemlabs.me/">
   <meta property="og:title" content="Artem Polishchuk">
-  <meta property="og:description" content="Apps I build, music I make, and how to reach me.">
+  <meta property="og:description" content="Travel marketing by day. Apps, beats and games nights the rest of the time.">
   <meta property="og:url" content="https://artemlabs.me/">
   <meta property="og:type" content="website">
-  <!-- TODO: add assets/og.jpg (1200x630) and uncomment for nice link previews -->
-  <!-- <meta property="og:image" content="https://artemlabs.me/assets/og.jpg"> -->
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1a1815" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1222" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="top">
-  <a class="mark" href="#top" aria-label="Back to top">artem<span>labs</span></a>
-  <nav aria-label="Sections">
-    <a href="#work">Work</a>
-    <a href="#music">Music</a>
-    <a href="#now">Now</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="bar">
+  <a class="logo" href="#top" aria-label="Back to top">artem<b>labs</b></a>
+  <a class="bar-cta magnet" href="mailto:artem@artemlabs.me">Say hi</a>
 </header>
 
-<main id="main">
+<main id="top">
 
-  <!-- ───────────── Hello ───────────── -->
-  <section class="hello" id="top">
-    <div class="hello-text">
-      <p class="eyebrow">Hi, I'm</p>
-      <h1>Artem <em>Polishchuk</em>
-        <svg class="squiggle" viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12 C 40 3, 70 16, 110 9 S 180 4, 220 10 S 280 14, 298 6"/></svg>
-      </h1>
-      <p class="lede">
-        I work in travel marketing in Berlin. After hours I build apps that do
-        one job properly, and I make music as Shinju Beats and Cyber Forge.
-      </p>
-      <p class="hello-meta">
-        <span>Based in Berlin</span>
-        <span class="todo-wrap"><span class="dot" aria-hidden="true">·</span>
-        <span><span class="status-dot" aria-hidden="true"></span><span class="todo">[open to work / not looking]</span></span></span>
-      </p>
-      <div class="hello-actions">
-        <a class="btn" href="#contact">Get in touch</a>
-        <a class="btn ghost" href="#cv">Download CV</a>
-      </div>
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <p class="hello"><span class="wave" aria-hidden="true">👋</span> Привіт, I'm</p>
+    <h1>Artem<span class="dot">.</span></h1>
+    <p class="rotator" aria-live="polite">
+      I <span class="rot" data-words="market travel.|build apps.|make beats.|throw games nights.|chase padel balls.|run half marathons.">market travel.</span>
+    </p>
+    <p class="sub">Ukrainian, living in Berlin. Marketing by day, building things by night.</p>
+    <div class="hero-actions">
+      <a class="btn magnet" href="mailto:artem@artemlabs.me">Say hi <span aria-hidden="true">→</span></a>
+      <a class="btn ghost magnet" href="https://www.linkedin.com/in/artempolishchuk/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost magnet cv-btn" href="cv/Artem-Polishchuk-CV.pdf" download hidden>CV <span aria-hidden="true">↓</span></a>
     </div>
 
-    <figure class="polaroid tilt-r">
-      <div class="photo"><img src="assets/photos/me.jpg" alt="Artem" data-label="me.jpg"></div>
-      <figcaption>that's me <span class="todo">[change caption]</span></figcaption>
+    <figure class="me" hidden>
+      <img src="assets/photos/me.jpg" alt="Artem">
     </figure>
+
+    <div class="stitch" aria-hidden="true"></div>
   </section>
 
-  <!-- ───────────── About ───────────── -->
-  <section class="about" id="about">
-    <h2 class="section-title"><span class="num">01</span> A bit about me</h2>
-    <div class="prose">
-      <!-- Draft written from your projects. Rewrite it in your own words, it should sound like you talking. -->
-      <p>
-        By day I work in travel marketing: getting people excited about a place
-        and making it easy for them to actually book the trip.
-        <span class="todo">[company / role, if you want to name it]</span>
-      </p>
-      <p>
-        Most of what I build on the side starts with something that annoyed me. Typing out a thought
-        I'd already said out loud. Three broker apps that never agree on what I own.
-        A video on my phone that I wanted on the TV without signing up for anything.
-        Or a city full of people who'd like to meet someone new over a game.
-      </p>
-      <p>
-        So I build the fix, and then I keep going until it feels right to use.
-        I care about the boring parts: that the numbers add up, that the app works
-        offline, that the privacy page says exactly what happens to your data and nothing more.
-      </p>
-      <p>
-        Away from the screen I'm usually doing some kind of sport. I run half marathons,
-        play a lot of padel (level 2 on Playtomic, and working on it), and go snowboarding
-        whenever there's snow. I'm always
-        learning something new. And I make music: Japanese-inspired chill beats as
-        Shinju Beats, and singles on Spotify as Cyber Forge.
-      </p>
+  <!-- ── Sides ── -->
+  <section class="sides" id="sides">
+    <h2 class="label">Pick a side of me</h2>
+    <div class="tabs" role="tablist" aria-label="Sides of Artem">
+      <button role="tab" aria-selected="true" aria-controls="p-market" id="t-market" data-c="blue">Marketer</button>
+      <button role="tab" aria-selected="false" aria-controls="p-build" id="t-build" tabindex="-1" data-c="ink">Builder</button>
+      <button role="tab" aria-selected="false" aria-controls="p-host" id="t-host" tabindex="-1" data-c="pink">Host</button>
+      <button role="tab" aria-selected="false" aria-controls="p-music" id="t-music" tabindex="-1" data-c="violet">Musician</button>
+      <button role="tab" aria-selected="false" aria-controls="p-sport" id="t-sport" tabindex="-1" data-c="green">Athlete</button>
     </div>
 
-    <ul class="what-i-do">
-      <li><span class="wid-k">Day job</span><span class="wid-v">Travel marketing: campaigns, content and the numbers behind them <span class="todo">[adjust]</span></span></li>
-      <li><span class="wid-k">Side projects</span><span class="wid-v">Mac, iPhone and web apps, designed and built end to end</span></li>
-      <li><span class="wid-k">Community</span><span class="wid-v">Founder and organiser of fun at Playhouse Social Club</span></li>
-      <li><span class="wid-k">Sport</span><span class="wid-v">Half marathons, padel (level 2) and snowboarding</span></li>
-      <li><span class="wid-k">Music</span><span class="wid-v">Shinju Beats on YouTube, Cyber Forge on Spotify</span></li>
-    </ul>
-
-    <div class="photo-strip" aria-label="A few photos">
-      <figure class="polaroid small tilt-l">
-        <div class="photo"><img src="assets/photos/desk.jpg" alt="" data-label="desk.jpg"></div>
-        <figcaption><span class="todo">[at the desk]</span></figcaption>
-      </figure>
-      <figure class="polaroid small tilt-r2">
-        <div class="photo"><img src="assets/photos/studio.jpg" alt="" data-label="studio.jpg"></div>
-        <figcaption><span class="todo">[making beats]</span></figcaption>
-      </figure>
-      <figure class="polaroid small tilt-l2">
-        <div class="photo"><img src="assets/photos/outside.jpg" alt="" data-label="outside.jpg"></div>
-        <figcaption><span class="todo">[somewhere outside]</span></figcaption>
-      </figure>
+    <div class="panels">
+      <div class="panel" role="tabpanel" id="p-market" aria-labelledby="t-market">
+        <p class="big">I help people fall for a place, then make it easy to actually book the trip.</p>
+        <p>That's my day job: travel marketing, here in Berlin.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-build" aria-labelledby="t-build" hidden>
+        <p class="big">If something annoys me enough, I build the fix.</p>
+        <p>Four of those are below. Mac, iPhone, Apple TV and web.</p>
+        <a class="arrow-link" href="#built">See what I've built ↓</a>
+      </div>
+      <div class="panel" role="tabpanel" id="p-host" aria-labelledby="t-host" hidden>
+        <p class="big">I started Playhouse Social Club so adults in Berlin could meet people by actually playing something.</p>
+        <p>Padel, volleyball, shuffleboard, paint nights. I'm the organiser of fun.</p>
+        <a class="arrow-link" href="https://playhousesocialclub.com" target="_blank" rel="noopener">playhousesocialclub.com ↗</a>
+      </div>
+      <div class="panel" role="tabpanel" id="p-music" aria-labelledby="t-music" hidden>
+        <p class="big">Two names, two moods.</p>
+        <p>Shinju Beats for Japanese-inspired chill. Cyber Forge for everything else.</p>
+        <a class="arrow-link" href="#music">Put a record on ↓</a>
+      </div>
+      <div class="panel" role="tabpanel" id="p-sport" aria-labelledby="t-sport" hidden>
+        <p class="big">Half marathons, padel at level 2, snowboarding when there's snow.</p>
+        <p>Always learning the next thing.</p>
+      </div>
     </div>
   </section>
 
-  <!-- ───────────── Work ───────────── -->
-  <section id="work">
-    <h2 class="section-title"><span class="num">02</span> Things I've built</h2>
-
-    <article class="project">
-      <div class="project-head">
-        <img class="app-icon" src="assets/icons/sayless.svg" alt="" width="52" height="52">
-        <div>
-          <h3>SayLess</h3>
-          <p class="kicker">Dictation and meeting notes for Mac</p>
-        </div>
-        <span class="tag live">Free beta</span>
-      </div>
-      <p>
-        Hold <kbd>fn</kbd>, say what you mean, let go. Clean text shows up wherever your
-        cursor was, in any app. It also takes meeting notes without a bot joining the call.
-        It works the moment you install it, no account and no setup, and keeps working offline.
-      </p>
-      <ul class="facts">
-        <li>Native Swift, macOS 14+</li>
-        <li>Shipped 30+ releases, now on 2.33</li>
-        <li>Updates itself, notarized by Apple</li>
-      </ul>
-      <div class="project-shot">
-        <img src="assets/shots/sayless.png" alt="SayLess screenshot" data-label="shots/sayless.png">
-      </div>
-      <a class="link" href="https://www.sayless.club/" target="_blank" rel="noopener">sayless.club <span aria-hidden="true">↗</span></a>
-    </article>
-
-    <article class="project">
-      <div class="project-head">
-        <img class="app-icon" src="assets/icons/alphaflow.png" alt="" width="52" height="52">
-        <div>
-          <h3>AlphaFlow</h3>
-          <p class="kicker">One honest view of your investments</p>
-        </div>
-        <span class="tag">In progress</span>
-      </div>
-      <p>
-        If you invest through more than one broker in Europe, nothing shows you the whole
-        picture. AlphaFlow reads your statements from Revolut, Trade Republic and Scalable
-        Capital and reconciles them into one view of what you actually own. There's research,
-        screening and tracking of US Congress trade disclosures, plus an AI review that is only
-        allowed to quote data it was actually given.
-      </p>
-      <ul class="facts">
-        <li>Next.js, TypeScript, Postgres</li>
-        <li>Web app and iOS app</li>
-        <li>Every total is re-checked against the raw transactions</li>
-      </ul>
-      <div class="project-shot">
-        <img src="assets/shots/alphaflow.png" alt="AlphaFlow screenshot" data-label="shots/alphaflow.png">
-      </div>
-      <a class="link" href="https://alphaflow.one" target="_blank" rel="noopener">alphaflow.one <span aria-hidden="true">↗</span></a>
-    </article>
-
-    <article class="project">
-      <div class="project-head">
-        <img class="app-icon" src="assets/icons/tvflow.png" alt="" width="52" height="52">
-        <div>
-          <h3>TVFlow</h3>
-          <p class="kicker">Send videos from your iPhone to Apple TV</p>
-        </div>
-        <span class="tag soon">Coming to the App Store</span>
-      </div>
-      <p>
-        Open a video in TVFlow's browser, press play, and it spots the stream and puts a Cast
-        button under your thumb. It also sends clips from your Photos and Files straight to the
-        TV at full quality. Everything goes over your own Wi-Fi: no cables, no account,
-        nothing in the cloud. Your phone becomes the remote.
-      </p>
-      <ul class="facts">
-        <li>SwiftUI apps for iPhone, iPad and Apple TV</li>
-        <li>Safari share sheet: Share → Cast in TVFlow</li>
-        <li>4-digit PIN pairing so neighbours stay off your TV</li>
-      </ul>
-      <div class="project-shot">
-        <img src="assets/shots/tvflow.png" alt="TVFlow screenshot" data-label="shots/tvflow.png">
-      </div>
-      <a class="link" href="https://tvflow-three.vercel.app/" target="_blank" rel="noopener">TVFlow website <span aria-hidden="true">↗</span></a>
-    </article>
-
-    <article class="project">
-      <div class="project-head">
-        <img class="app-icon contain" src="assets/icons/playhouse.png" alt="" width="52" height="52">
-        <div>
-          <h3>Playhouse Social Club</h3>
-          <p class="kicker">Founder. Games nights for adults in Berlin</p>
-        </div>
-        <span class="tag live">Live</span>
-      </div>
-      <p>
-        A social games league for adults who want to meet people and actually play.
-        No pressure, no cliques, no experience needed. Padel, volleyball, shuffleboard,
-        paint nights and the odd party. I founded it, I organise the fun, and I built the
-        website behind it, from the event pages and sign-ups to payments, waivers and
-        confirmation emails.
-      </p>
-      <ul class="facts">
-        <li>Next.js, Supabase, Mollie payments</li>
-        <li>Sign-ups, tickets and capacity in one place</li>
-        <li>Waivers and confirmation emails built in</li>
-      </ul>
-      <div class="project-shot">
-        <img src="assets/shots/playhouse.png" alt="Playhouse Social Club screenshot" data-label="shots/playhouse.png">
-      </div>
-      <a class="link" href="https://playhousesocialclub.com" target="_blank" rel="noopener">playhousesocialclub.com <span aria-hidden="true">↗</span></a>
-    </article>
+  <!-- ── Built ── -->
+  <section class="built" id="built">
+    <h2 class="label">Things I've built</h2>
+    <div class="grid">
+      <a class="tile" style="--brand:#1FBFA9" href="https://www.sayless.club/" target="_blank" rel="noopener">
+        <img src="assets/icons/sayless.svg" alt="" width="56" height="56">
+        <span class="t-name">SayLess</span>
+        <span class="t-line">Hold fn, talk, and clean text lands wherever you're typing. Mac.</span>
+        <span class="t-tag">Free beta ↗</span>
+      </a>
+      <a class="tile" style="--brand:#6a5cff" href="https://alphaflow.one" target="_blank" rel="noopener">
+        <img src="assets/icons/alphaflow.png" alt="" width="56" height="56">
+        <span class="t-name">AlphaFlow</span>
+        <span class="t-line">All your brokers in one honest view of what you own.</span>
+        <span class="t-tag">alphaflow.one ↗</span>
+      </a>
+      <a class="tile" style="--brand:#2f7dff" href="https://tvflow-three.vercel.app/" target="_blank" rel="noopener">
+        <img src="assets/icons/tvflow.png" alt="" width="56" height="56">
+        <span class="t-name">TVFlow</span>
+        <span class="t-line">Send any video from your iPhone to Apple TV. No cables, no account.</span>
+        <span class="t-tag">Coming to the App Store ↗</span>
+      </a>
+      <a class="tile" style="--brand:#ff4f8b" href="https://playhousesocialclub.com" target="_blank" rel="noopener">
+        <img class="contain" src="assets/icons/playhouse.png" alt="" width="56" height="56">
+        <span class="t-name">Playhouse</span>
+        <span class="t-line">Games nights for adults in Berlin. I founded it and built the site.</span>
+        <span class="t-tag">Live ↗</span>
+      </a>
+    </div>
   </section>
 
-  <!-- ───────────── Music ───────────── -->
-  <section id="music" class="music">
-    <h2 class="section-title"><span class="num">03</span> Music</h2>
-    <p class="section-intro">
-      I make music under two names. <strong>Shinju Beats</strong> is Japanese-inspired
-      chill beats on YouTube. <strong>Cyber Forge</strong> is where my singles go out on
-      Spotify. Press play, either one is a good soundtrack for the rest of this page.
+  <!-- ── Music ── -->
+  <section class="music" id="music">
+    <h2 class="label">Put a record on</h2>
+    <div class="records">
+      <button class="record" type="button" data-embed="yt" aria-label="Play Neon Ghosts by Shinju Beats">
+        <span class="vinyl" style="--label:#ffd23f"><span class="lbl">Shinju<br>Beats</span></span>
+        <span class="r-meta"><b>Side A · Shinju Beats</b>Neon Ghosts</span>
+      </button>
+      <button class="record" type="button" data-embed="sp" aria-label="Play Password by Cyber Forge">
+        <span class="vinyl" style="--label:#2747f5"><span class="lbl">Cyber<br>Forge</span></span>
+        <span class="r-meta"><b>Side B · Cyber Forge</b>Password</span>
+      </button>
+    </div>
+    <div class="player" id="player" hidden></div>
+    <p class="more">
+      <a href="https://www.youtube.com/channel/UC3qr3rDi9Gxe5oSRybQ1Thg" target="_blank" rel="noopener">More on YouTube ↗</a>
+      <a href="https://open.spotify.com/artist/2DpLZRr48Epcf6eYl2bvzH" target="_blank" rel="noopener">More on Spotify ↗</a>
     </p>
+  </section>
 
-    <div class="players">
-      <div class="video">
-        <iframe src="https://www.youtube-nocookie.com/embed/iYwDueMD0aE" title="Neon Ghosts by Shinju Beats on YouTube" loading="lazy"
-          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <!-- ── Now ── -->
+  <section class="now" aria-label="What I'm up to now">
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Now:</span><span>shipping SayLess updates</span><span>✦</span><span>getting TVFlow into the App Store</span><span>✦</span><span>running December at Playhouse</span><span>✦</span><span>trying to get past padel level 2</span><span>✦</span><span>waiting for snow</span><span>✦</span>
+        <span>Now:</span><span>shipping SayLess updates</span><span>✦</span><span>getting TVFlow into the App Store</span><span>✦</span><span>running December at Playhouse</span><span>✦</span><span>trying to get past padel level 2</span><span>✦</span><span>waiting for snow</span><span>✦</span>
       </div>
-      <iframe class="spotify" src="https://open.spotify.com/embed/track/0K2PkJQiwB8EPxyKgT8eAt?utm_source=generator&amp;theme=0" title="Password by Cyber Forge on Spotify"
-        height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
     </div>
-
-    <div class="music-grid">
-      <a class="music-card yt" href="https://www.youtube.com/channel/UC3qr3rDi9Gxe5oSRybQ1Thg" target="_blank" rel="noopener">
-        <span class="music-label">YouTube</span>
-        <span class="music-title">Shinju Beats</span>
-        <span class="music-sub">Japanese-inspired chill beats</span>
-        <span class="arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="music-card sp" href="https://open.spotify.com/artist/2DpLZRr48Epcf6eYl2bvzH" target="_blank" rel="noopener">
-        <span class="music-label">Spotify</span>
-        <span class="music-title">Cyber Forge</span>
-        <span class="music-sub">Password, Zero Visibility, Echoes in the Night</span>
-        <span class="arrow" aria-hidden="true">↗</span>
-      </a>
-    </div>
+    <p class="sr-only">Right now: shipping SayLess updates, getting TVFlow into the App Store, running December at Playhouse, trying to get past padel level 2, and waiting for snow.</p>
   </section>
 
-  <!-- ───────────── Now ───────────── -->
-  <section id="now" class="now">
-    <h2 class="section-title"><span class="num">04</span> What I'm doing now</h2>
-    <div class="note">
-      <p class="note-date">Updated November 2026</p>
-      <ul>
-        <li>Fixing the small things in SayLess so dictation only ever writes what you actually said.</li>
-        <li>Getting TVFlow through App Store review, and making Apple TV find your phone every time.</li>
-        <li>Writing for the AlphaFlow blog: going long vs short, the yield curve, currency risk.</li>
-        <li>Running December at Playhouse: R&amp;B &amp; Paint and a Christmas get-together.</li>
-        <li>Playing padel around Berlin and trying to get past level 2.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ───────────── Elsewhere ───────────── -->
-  <section id="links" class="links">
-    <h2 class="section-title"><span class="num">05</span> Elsewhere</h2>
-    <ul class="link-list">
-      <li>
-        <a href="https://open.spotify.com/artist/2DpLZRr48Epcf6eYl2bvzH" target="_blank" rel="noopener">
-          <span class="ll-name">Cyber Forge</span>
-          <span class="ll-desc">My music on Spotify</span>
-          <span class="ll-arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/ambergoni" target="_blank" rel="noopener">
-          <span class="ll-name">GitHub</span>
-          <span class="ll-desc">Code and releases</span>
-          <span class="ll-arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.linkedin.com/in/artempolishchuk/" target="_blank" rel="noopener">
-          <span class="ll-name">LinkedIn</span>
-          <span class="ll-desc">Work history, the formal version</span>
-          <span class="ll-arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://playhousesocialclub.com" target="_blank" rel="noopener">
-          <span class="ll-name">Playhouse</span>
-          <span class="ll-desc">Games nights in Berlin</span>
-          <span class="ll-arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a href="#TODO-playtomic" target="_blank" rel="noopener" data-todo-link>
-          <span class="ll-name">Playtomic</span>
-          <span class="ll-desc">Find me for a padel match <span class="todo">[profile link]</span></span>
-          <span class="ll-arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.youtube.com/channel/UC3qr3rDi9Gxe5oSRybQ1Thg" target="_blank" rel="noopener">
-          <span class="ll-name">YouTube</span>
-          <span class="ll-desc">Shinju Beats</span>
-          <span class="ll-arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-    </ul>
-  </section>
-
-  <!-- ───────────── CV ───────────── -->
-  <section id="cv" class="cv">
-    <h2 class="section-title"><span class="num">06</span> CV</h2>
-    <p class="section-intro">For hiring teams. Short, one file, no surprises.</p>
-    <div class="cv-row">
-      <a class="cv-file" href="cv/Artem-Polishchuk-CV.pdf" download>
-        <span class="cv-icon" aria-hidden="true">PDF</span>
-        <span class="cv-text">
-          <span class="cv-name">CV, English</span>
-          <span class="cv-sub">Artem-Polishchuk-CV.pdf</span>
-        </span>
-        <span class="cv-dl" aria-hidden="true">↓</span>
-      </a>
-      <!-- Second CV (e.g. German). Delete this block if you only have one. -->
-      <a class="cv-file" href="cv/Artem-Polishchuk-Lebenslauf.pdf" download>
-        <span class="cv-icon" aria-hidden="true">PDF</span>
-        <span class="cv-text">
-          <span class="cv-name">Lebenslauf, Deutsch <span class="todo">[keep?]</span></span>
-          <span class="cv-sub">Artem-Polishchuk-Lebenslauf.pdf</span>
-        </span>
-        <span class="cv-dl" aria-hidden="true">↓</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- ───────────── Contact ───────────── -->
-  <section id="contact" class="contact">
-    <h2 class="big">Say hello.</h2>
-    <p>
-      Travel marketing, a project, a beat you want to use, or a question about one of the apps.
-      Email is best. I read everything.
-    </p>
-    <div class="contact-row">
-      <a class="email" href="mailto:artem@artemlabs.me">artem@artemlabs.me</a>
+  <!-- ── Say hi ── -->
+  <section class="hi" id="hi">
+    <h2>Got a project, a role, a trip, or a padel match? <span class="hl">Say hi.</span></h2>
+    <div class="mail-row">
+      <a class="mail" href="mailto:artem@artemlabs.me">artem@artemlabs.me</a>
       <button class="copy" type="button" data-copy="artem@artemlabs.me">Copy</button>
     </div>
   </section>
@@ -368,8 +160,13 @@
 </main>
 
 <footer class="foot">
-  <p>Made by hand in Berlin. © <span id="year">2026</span> Artem Polishchuk</p>
-  <a href="#top">Back to top ↑</a>
+  <nav aria-label="Elsewhere">
+    <a href="https://www.linkedin.com/in/artempolishchuk/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.youtube.com/channel/UC3qr3rDi9Gxe5oSRybQ1Thg" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://open.spotify.com/artist/2DpLZRr48Epcf6eYl2bvzH" target="_blank" rel="noopener">Spotify</a>
+    <a href="https://playhousesocialclub.com" target="_blank" rel="noopener">Playhouse</a>
+  </nav>
+  <p>Made in Berlin by a Ukrainian · © <span id="year">2026</span></p>
 </footer>
 
 <script src="site.js"></script>
