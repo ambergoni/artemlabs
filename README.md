@@ -2,6 +2,10 @@
 
 My personal site. Plain HTML and CSS, no build step. Open `index.html` in a browser to see it.
 
+## Link preview
+
+`assets/og.png` (1200x630) is the LinkedIn and social preview. Its source is `assets/og-src/og.html`; re-render with headless Chrome at 1200x630 after changing it.
+
 ## Filling it in
 
 Anything highlighted in yellow on the page is a placeholder. Search `index.html` for `todo` and `TODO` to find them all.
