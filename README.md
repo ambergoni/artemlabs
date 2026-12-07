@@ -2,6 +2,10 @@
 
 My personal site. Plain HTML and CSS, no build step. Open `index.html` in a browser to see it.
 
+## Look
+
+Paper, ink and red thread. The cross-stitch (portrait, ornament band, city dishes, thread) is drawn by `site.js` on canvas; patterns for the dishes are 16x16 grids at the top of the dishes block. The portrait is generated from `assets/photos/me.jpg`.
+
 ## Link preview
 
 `assets/og.png` (1200x630) is the LinkedIn and social preview. Its source is `assets/og-src/og.html`; re-render with headless Chrome at 1200x630 after changing it.
